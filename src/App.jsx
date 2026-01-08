@@ -33,28 +33,14 @@ function App() {
   return (
     <form onSubmit={SendMessage}>
       <label>Ismingizni kiriting</label><br />
-      <input
-        type="text"
-        value={name}
-        onChange={(e) => setName(e.target.value)}
-        placeholder="Ism kiriting..."
-      /><br />
+      <input type="text"  value={name} onChange={(e) => setName(e.target.value)} placeholder="Ism kiriting..." required/><br />
 
       <label>Familyangizni kiriting</label><br />
       <input
-        type="text"
-        value={surname}
-        onChange={(e) => setSurname(e.target.value)}
-        placeholder="Familyangiz..."
-      /><br />
+        type="text" value={surname}  onChange={(e) => setSurname(e.target.value)}  placeholder="Familyangiz..."required/><br />
 
       <label>Telefon raqamingizni kiriting</label><br />
-      <input
-        type="text"
-        value={phone}
-        onChange={(e) => setPhone(e.target.value)}
-        placeholder="+998xxxxxxxxx"
-      /><br />
+      <input  type="tel"  value={phone}  onChange={(e) => setPhone(e.target.value)}  placeholder="+998xxxxxxxxx" required/><br />
 
       <button type="submit">Ro'yxatdan o'tish</button>
     </form>
